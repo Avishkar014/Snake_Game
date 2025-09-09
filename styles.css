@@ -1,0 +1,45 @@
+.startbtn {
+  background-color: #06b6d4 !important; /* bright cyan */
+  color: white !important;
+  padding: 0.625rem 1.25rem;
+  border: none;
+  border-radius: 0.3125rem;
+  cursor: pointer;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1rem;
+  box-shadow: 0 4px #0891b2;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.restartbtn {
+  background-color: #ef4444 !important; /* bright red */
+  color: white !important;
+  padding: 0.625rem 1.25rem;
+  border: none;
+  border-radius: 0.3125rem;
+  cursor: pointer;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1rem;
+  box-shadow: 0 4px #b91c1c;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.startbtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px #0891b2;
+}
+
+.restartbtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px #b91c1c;
+}
+
+.startbtn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px #0891b2;
+}
+
+.restartbtn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px #b91c1c;
+}
